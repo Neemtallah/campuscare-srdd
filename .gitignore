@@ -1,0 +1,21 @@
+# Local drafts and course material kept outside the repository
+/CampusCare_SRDD_Final_Template.docx
+/CampusCare_SRDD_Final_Template_preview.pdf
+/CSC455 - Project Brief - Fall 2026.docx
+/CSC455_Project_Brief_Fall_2026.docx
+
+# Backups of the SRDD made before edits
+*_backup*.docx
+*.docx.tmp
+*.bak
+
+# Office / draw.io lock and temp files
+~$*
+.~lock.*#
+*.drawio.bkp
+*.drawio.dtmp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
