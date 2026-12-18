@@ -60,9 +60,9 @@ campuscare-srdd/
 
 ## Git workflow
 
-- `main` is protected and always contains a reviewed version.
+- `main` is protected: direct pushes are blocked and every change reaches `main` through a pull request.
 - Work is done on feature branches: `feature/requirements`, `feature/uml-models`, `feature/architecture-patterns`, `feature/validation-git`, `docs/final-review`.
-- Every change reaches `main` through a **pull request reviewed by the other member**.
+- All repository files were uploaded and merged through pull requests via the `Neemtallah` account on behalf of the team, **without a separate approving review**.
 - Releases are tagged `v1.0-progress-review` (Week 13) and `v2.0-final` (December 4, 2026).
 
 ### Commit message convention
